@@ -2,14 +2,14 @@
 We need to export as FBX, as it is the community standard, and can be reimported into blender if needed.
 
 ## Preparations
-Before we export, we will have to give the different elements proper names. Materials should have a global unique name before exporting.
+Before we export, we have to give the different elements proper names. Materials should have a global unique name before exporting.
 
-1. Go to you Outliner Editor (basically the Hierarchy, which you see a list of objects)
+1. Go to your Outliner Editor (basically the Hierarchy, which you see a list of objects)
 2. Change the _Display Mode_ to "Blender File". (The second button on the header bar)
 3. Rename the materials, and remove unwanted materials.
 
 ## Static Models
-1. Select the object you want to export.
+1. Select the objects you want to export.
 2. Export > Fbx(.fbx), and configure the export settings as follows:
 ```
 Include           	> Selected objects              	[✓]       	// Only export the selected objects
@@ -18,7 +18,7 @@ Transform         	> !Experimental! Apply Transform	[✓]       	// Prevent scal
 3. Leave all other settings as default, and export. (You can right click and _Reset to Default Value_)
 
 ## Objects with animations
-To export animated objects, you will have to do some additional preparations and configurations.
+To export animated objects, you have to do additional preparations and configurations.
 ### Additional Preparation
 Actions (animations) that is not meant to be exported must be removed before exporting.
 1. Rename the actions, and remove unwanted action. (in Outliner > Blender File _Display Mode_)
